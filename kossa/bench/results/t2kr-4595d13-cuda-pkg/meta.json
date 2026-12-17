@@ -1,0 +1,8 @@
+{
+ "sec": 15.8,
+ "exe": "transcribe2-cli.exe",
+ "model": "cohere-transcribe-2.0-q8_0.gguf",
+ "extra": [],
+ "cer": 7.57,
+ "cer_verbatim": 2.57
+}

@@ -65,3 +65,16 @@ GitHub Releases 에 두 가지를 올린다. 앱은 받은 뒤 SHA-256으로 확
 ## 라이선스
 
 엔진·모델 모두 Apache-2.0. `LICENSE`, `NOTICE`, `THIRD_PARTY_NOTICES.md` 를 배포 파일에 함께 넣는다.
+
+## 단어장 힌트 (2026-12-17)
+
+`bench.py run t2kr-4595d13-hot8 ... --hotword 곽윤기 --hotword 오굴굴 ...` — 강연에서 틀린 이름 5개와 강연과 무관한
+조합 용어 10개를 넣었다. 전체 7.57% → 7.52%, 78분 15.8초 → 17.1초.
+"곽윤기"(과균기 4번 → 0)와 "콘텐츠"(컨텐츠 7 → 5, `--hotword-bias 14` 면 1)는 고쳤고 무관한 용어가 끼어든 곳은 0.
+자모가 많이 다른 이름(송길영 → 송길락, 오굴굴 → 어글글)은 못 고친다 — 엔진이 비슷한 낱말만 바꾸기 때문.
+
+## 빌드 도구
+
+cmake·ninja 는 VS 2022 Build Tools 에 들어 있는 것을 쓴다(`Common7\IDE\CommonExtensions\Microsoft\CMake`).
+따로 설치할 것은 CUDA Toolkit 12.x 와 VS Build Tools(C++) 뿐이다.
+
