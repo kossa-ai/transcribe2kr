@@ -1,0 +1,8 @@
+{
+ "sec": 84,
+ "exe": "faster-whisper (app engine, cuda float16, beam 5)",
+ "model": "large-v3-turbo",
+ "extra": [],
+ "cer": 7.67,
+ "cer_verbatim": 3.06
+}

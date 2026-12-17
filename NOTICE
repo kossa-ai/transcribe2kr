@@ -61,3 +61,16 @@ submodules of this repository:
 This project is not affiliated with, endorsed by, or sponsored by Cohere.
 "Cohere" and "Transcribe" are trademarks of their respective owners and are
 used here only to identify the model this software runs.
+
+(kossa) KOSSA distribution
+Copyright 2026 KOSSA (kossa-ai)
+
+This repository redistributes transcribe2kr.cpp built for Windows + NVIDIA CUDA 12
+for the KOSSA video editor. The additions are confined to the kossa/ directory
+(Windows build script, Korean accuracy benchmark) and this paragraph; the
+engine sources are unmodified. Not affiliated with or endorsed by Cohere or the
+transcribe2kr.cpp / transcribe2.cpp authors.
+
+The Windows package also contains cudart64_12.dll from the NVIDIA CUDA Toolkit,
+redistributed under the NVIDIA CUDA Toolkit EULA (redistributable runtime), and
+links zlib (zlib License, Copyright (C) 1995-2024 Jean-loup Gailly and Mark Adler).

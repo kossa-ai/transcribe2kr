@@ -23,3 +23,8 @@ __pycache__/
 
 # (transcribe2kr) bundled Silero VAD weights (MIT, see THIRD_PARTY_NOTICES.md)
 !/assets/silero-vad-v6.gguf
+
+# (kossa)
+/dist/
+kossa/bench/data/
+kossa/bench/results/*/*.txt

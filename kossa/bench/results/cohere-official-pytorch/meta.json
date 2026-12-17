@@ -1,0 +1,10 @@
+{
+ "sec": 21,
+ "exe": "transformers 5.27.1 / torch 2.11 cu128, bf16",
+ "model": "CohereLabs/cohere-transcribe-2.0",
+ "extra": [
+  "vram 8.2GB"
+ ],
+ "cer": 7.59,
+ "cer_verbatim": 2.56
+}

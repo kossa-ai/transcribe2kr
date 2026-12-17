@@ -1,0 +1,10 @@
+{
+ "sec": 16,
+ "exe": "transcribe2-cli (3c315a8, CUDA 12.9, sm_75;86;89)",
+ "model": "cohere-transcribe-2.0-q8_0.gguf",
+ "extra": [
+  "vram ~2.8GB"
+ ],
+ "cer": 7.57,
+ "cer_verbatim": 2.57
+}
